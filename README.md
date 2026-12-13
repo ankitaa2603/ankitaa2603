@@ -153,5 +153,5 @@ const ankita = {
 </div>
 
 <!--QUOTE_START-->
-> 💡 Ruby is rubbish! PHP is phpantastic! – Nikita Popov
+> 💡 Any fool can write code that a computer can understand. Good programmers write code that humans can understand. – Martin Fowler
 <!--QUOTE_END-->
