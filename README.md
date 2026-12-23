@@ -153,5 +153,5 @@ const ankita = {
 </div>
 
 <!--QUOTE_START-->
-> 💡 Optimism is an occupational hazard of programming. – Kent Beck
+> 💡 Fix the cause, not the symptom. – Steve Maguire
 <!--QUOTE_END-->
